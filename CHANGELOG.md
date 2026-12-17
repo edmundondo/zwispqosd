@@ -7,6 +7,11 @@ All notable changes to the Zimbabwe ISP Tracker are recorded here. Format follow
 The version number shown here matches the `<meta name="app-version">` tag in `index.html`
 and the `v{version}` badge in each page's footer.
 
+## [1.7.1] — 2026-12-17
+
+### Changed
+- Brand footer switched to the Matokipedo footer v1 used on every Ed site: dark bar, rounded logo, grey "Live infrastructure monitoring by" with **Matokipedo** in bold gold. Lite pages carry the same footer.
+
 ## [1.7.0] — 2026-10-07
 
 ### Changed
